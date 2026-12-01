@@ -78,8 +78,21 @@ button { cursor: pointer; }
 }
 
 .content-pane > section { scroll-margin-top: 24px; padding-block: 16px; }
-.section-navigation { display: flex; flex-wrap: wrap; gap: 8px; padding: 16px; margin-bottom: 24px; border-radius: 12px; box-shadow: inset 5px 5px 11px #c5c5c5, inset -5px -5px 11px #fbfbfb; }
-.section-navigation a { padding: 8px 12px; border-radius: 8px; }
+.section-navigation {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    width: fit-content;
+    max-width: 100%;
+    gap: 4px;
+    padding: 8px 16px;
+    margin: 16px auto 32px;
+    border-radius: 999px;
+    background: #e5e7eb;
+    box-shadow: 5px 5px 11px #c5c5c5, -5px -5px 11px #fbfbfb;
+}
+.section-navigation a { padding: 10px 12px; border-radius: 999px; text-align: center; }
 .section-navigation a:hover { background: #d1d5db; }
 .skip-link { position: fixed; top: -100px; left: 16px; z-index: 50; background: #fff; padding: 12px; }
 .skip-link:focus { top: 8px; }

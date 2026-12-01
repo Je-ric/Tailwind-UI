@@ -18,6 +18,7 @@
 .neumorphism-3 {
   background: #dde1e7;
   box-shadow: -3px -3px 7px #ffffffa6, 3px 3px 5px rgba(94, 104, 121, 0.712);
+  transition: transform 140ms ease-in-out;
 }
 
 .neumorphism-3:hover {

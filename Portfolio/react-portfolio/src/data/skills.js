@@ -25,7 +25,7 @@ export const skills = [
         "categories": [
             "frontend"
         ],
-        "width": "60%"
+        "width": "80%"
     },
     {
         "name": "CSS",
@@ -34,7 +34,7 @@ export const skills = [
         "categories": [
             "frontend"
         ],
-        "width": "60%"
+        "width": "80%"
     },
     {
         "name": "JavaScript",
@@ -43,7 +43,7 @@ export const skills = [
         "categories": [
             "frontend"
         ],
-        "width": "25%"
+        "width": "40%"
     },
     {
         "name": "MySQL",
@@ -91,7 +91,7 @@ export const skills = [
             "framework",
             "frontend"
         ],
-        "width": "10%"
+        "width": "30%"
     },
     {
         "name": "Laravel",
@@ -111,7 +111,7 @@ export const skills = [
             "framework",
             "frontend"
         ],
-        "width": "30%"
+        "width": "40%"
     },
     {
         "name": "Tailwind CSS",
