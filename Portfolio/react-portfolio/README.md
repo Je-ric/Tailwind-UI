@@ -50,3 +50,5 @@ This extraction preserved the rendered HTML byte-for-byte. Existing tests, canon
 
 ## Responsive profile and navigation
 The profile is compact and collapsible on mobile and short screens, with a full persistent sidebar on supported desktop sizes. The pill navigation stays at the top while scrolling and highlights the current section using shared gradient and inset-shadow tokens. The tracking hook supports desktop pane scrolling, mobile page scrolling, resizing, direct anchors and the final section. No dependencies were added. Seven tests, the production build, canonical class checks and server-rendered accessibility checks passed; live browser validation remains pending.
+
+Navigation and Skills filters share `.tab-label`, `--shadow-tag-color` and `--shadow-tab-active`. Navigation retains its pill radius and active gradient background; text uses the Skills tab style.

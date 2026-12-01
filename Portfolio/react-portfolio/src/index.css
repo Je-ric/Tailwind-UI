@@ -112,21 +112,16 @@ button { cursor: pointer; }
     background: var(--color-surface);
     box-shadow: var(--shadow-panel-raised);
 }
-.section-navigation a { padding: 10px 12px; border-radius: 999px; text-align: center; }
+.section-navigation a { padding: 10px 12px; border-radius: 999px; text-align: center; box-shadow: var(--shadow-tag-color); }
 .section-navigation a:hover { background: #d1d5db; }
 .section-navigation a[aria-current="location"] {
     background: var(--gradient-accent);
-    box-shadow: var(--shadow-tool-inset);
-    font-weight: 600;
-}
-.section-navigation a[aria-current="location"] span {
-    background: var(--gradient-navigation-text);
-    background-clip: text;
-    -webkit-text-fill-color: transparent;
+    box-shadow: var(--shadow-tab-active);
+    color: #000;
 }
 @media (forced-colors: active) {
     .section-navigation a[aria-current="location"] { outline: 2px solid Highlight; }
-    .section-navigation a[aria-current="location"] span { background: none; -webkit-text-fill-color: LinkText; }
+    .section-navigation .tab-label { text-shadow: none; }
 }
 .skip-link { position: fixed; top: -100px; left: 16px; z-index: 50; background: #fff; padding: 12px; }
 .skip-link:focus { top: 8px; }

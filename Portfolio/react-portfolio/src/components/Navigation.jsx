@@ -13,7 +13,7 @@ export default function Navigation() {
     return <nav ref={navigationRef} className="section-navigation" aria-label="Portfolio sections">
         {sections.map(([id, label]) => (
             <a key={id} href={`#${id}`} aria-current={activeId === id ? "location" : undefined}>
-                <span>{label}</span>
+                <span className="tab-label">{label}</span>
             </a>
         ))}
     </nav>;

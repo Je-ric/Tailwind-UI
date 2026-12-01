@@ -11,7 +11,6 @@
     --color-mint: #95ffe0;
     --color-accent: #0575e6;
     --gradient-accent: linear-gradient(-60deg, var(--color-blue), var(--color-mint));
-    --gradient-navigation-text: linear-gradient(-60deg, #240b36, var(--color-text));
     --shadow-raised: 5px 5px 10px var(--color-shadow), -5px -5px 10px var(--color-white);
     --shadow-raised-hover: 8px 8px 15px var(--color-shadow), -8px -8px 15px var(--color-white);
     --shadow-panel-raised: 5px 5px 11px #c5c5c5, -5px -5px 11px #fbfbfb;
@@ -19,6 +18,7 @@
     --shadow-tool-raised: 4px 4px 8px #a3b1c6, -4px -4px 8px var(--color-white);
     --shadow-tool-inset: inset 3px 3px 6px #a3b1c6, inset -3px -3px 6px var(--color-white);
     --shadow-tag-raised: 3px 3px 6px var(--color-shadow), -3px -3px 6px var(--color-white);
+    --shadow-tab-active: inset 4px 4px 6px var(--color-shadow), inset -5px -5px 10px var(--color-white);
     --shadow-tag-color: 4px 4px 6px rgba(0, 0, 0, 0.1), -4px -4px 6px rgba(255, 255, 255, 0.9);
     --text-shadow-heading: 2px 2px 4px rgba(0, 0, 0, 0.4);
     --text-shadow-embossed: 2px 2px 5px var(--color-shadow), -2px -2px 5px var(--color-white);

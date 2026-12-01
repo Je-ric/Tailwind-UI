@@ -80,13 +80,7 @@
 
 .filter-btn.active {
   background: transparent;
-  box-shadow: inset 4px 4px 6px #bebebe, inset -5px -5px 10px var(--color-white);
+  box-shadow: var(--shadow-tab-active);
   color: #000;
 }
 
-.filter-btn span {
-  text-shadow: var(--text-shadow-heading);
-  display: block;
-  text-transform: capitalize;
-  font-size: 0.8rem;
-}

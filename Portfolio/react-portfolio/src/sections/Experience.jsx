@@ -21,7 +21,7 @@ export default function Experience() {
                     {categories.map(([value, label]) => (
                         <button key={value} type="button" aria-pressed={category === value} onClick={() => setCategory(value)}
                             className={`filter-btn rounded-lg px-3 py-3 text-sm text-white ${category === value ? "active" : ""}`}>
-                            <span>{label}</span>
+                            <span className="tab-label">{label}</span>
                         </button>
                     ))}
                 </div>
