@@ -30,8 +30,8 @@
 
 .circle {
   background: #e0e5ec;
-  box-shadow: 9px 9px 16px #a3b1c6, -9px -9px 16px #ffffff;
-  transition: 0.2s ease-in-out;
+  box-shadow: 9px 9px 16px #a3b1c6, -9px -9px 16px var(--color-white);
+  transition: var(--motion-normal) ease-in-out;
 }
 
 .circle:hover {
@@ -57,14 +57,14 @@
 
 .inner-circle {
   background: #e0e5ec;
-  box-shadow: inset 5px 5px 10px #a3b1c6, inset -5px -5px 10px #ffffff;
+  box-shadow: inset 5px 5px 10px #a3b1c6, inset -5px -5px 10px var(--color-white);
   border: 1px solid white;
   box-shadow: 5px 5px 10px rgba(0, 0, 0, 0.3);
 }
 
 .circle span,
 .circle-text {
-  text-shadow: 1px 1px 3px #bebebe, -1px -1px 3px #ffffff;
+  text-shadow: var(--text-shadow-soft);
   font-weight: bold;
 }
 
@@ -79,12 +79,9 @@
 }
 
 .image-container {
-  box-shadow: 5px 5px 10px #bebebe, -5px -5px 10px #ffffff;
+  box-shadow: var(--shadow-raised);
 }
 .timeline-img img {
   box-shadow: 0 4px 6px rgba(0, 0, 0, 0.2);
 }
 
-.timeline-title {
-  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.4);
-}

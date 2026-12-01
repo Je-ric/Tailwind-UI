@@ -138,7 +138,7 @@ export default function Education() {
                         <img src="images/education/JHS.png" alt="JHS" className="w-20 h-20 rounded-full shadow-lg transition-transform duration-300 hover:scale-110 hover:shadow-xl" loading="lazy" />
                         <img src="images/education/Bantug.jpg" alt="Bantug" className="w-20 h-20 rounded-full shadow-lg transition-transform duration-300 hover:scale-110 hover:shadow-xl" loading="lazy" />
                     </div>
-                    <h1 className="timeline-title text-[5rem] sm:text-4xl md:text-5xl lg:text-6xl font-extrabold uppercase text-[#e8e8e8] tracking-[10px] text-center mt-6 lg:mt-0">
+                    <h1 className="timeline-title text-[5rem] sm:text-4xl md:text-5xl lg:text-6xl font-extrabold uppercase text-[#e8e8e8] tracking-[10px] text-center mt-6 lg:mt-0 text-embossed">
                         {" EDUCATION "}
                     </h1>
                 </div>

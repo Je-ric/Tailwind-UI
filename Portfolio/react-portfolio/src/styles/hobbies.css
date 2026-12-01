@@ -1,6 +1,5 @@
 .floating-tag {
-  box-shadow: 4px 4px 8px #a3b1c6, -4px -4px 8px #ffffff;
-  text-shadow: 2px 2px 5px #bebebe, -2px -2px 5px #ffffff;
+  text-shadow: var(--text-shadow-embossed);
 }
 .floating-tag:hover {
   background: linear-gradient(145deg, #4a90e2, #6fbaf0);
@@ -27,32 +26,20 @@
     inset -5px -5px 15px rgba(149, 255, 224, 0.5);
 }
 .icon-label {
-  text-shadow: 1px 1px 3px #bebebe, -1px -1px 3px #ffffff;
+  text-shadow: var(--text-shadow-soft);
 }
 
 .logo-tags img {
   height: auto;
-  transition: all 0.2s ease;
+  transition: all var(--motion-normal) ease;
 }
 .logo-tags img:hover {
   transform: scale(1.1);
 }
 
-.hobbies-title {
-  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.4);
-}
-.interests-title {
-  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.4);
-}
-.amp-title {
-  text-shadow: 1px 1px 0 #000, -1px -1px 0 #000, 1px -1px 0 #000,
-    -1px 1px 0 #000;
-}
-
 .h-tag1 {
-  box-shadow: 4px 4px 6px rgba(0, 0, 0, 0.1),
-    -4px -4px 6px rgba(255, 255, 255, 0.9);
-  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.4);
+  box-shadow: var(--shadow-tag-color);
+  text-shadow: var(--text-shadow-heading);
 }
 .h-tag1:hover {
   transform: translateY(-5px) rotate(5deg);
@@ -62,9 +49,8 @@
 .h-tag1:nth-child(3) { background: linear-gradient(45deg, #9c27b0, #e91e63); }
 
 .h-tag {
-  box-shadow: 4px 4px 6px rgba(0, 0, 0, 0.1),
-    -4px -4px 6px rgba(255, 255, 255, 0.9);
-  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.4);
+  box-shadow: var(--shadow-tag-color);
+  text-shadow: var(--text-shadow-heading);
 }
 .h-tag:hover {
   transform: translateY(-5px) rotate(5deg);

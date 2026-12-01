@@ -10,7 +10,7 @@ export default function Projects() {
             {projects.map(project => (
                 <button key={project.id} type="button" aria-pressed={project.id === selectedId}
                     aria-controls="project-content" onClick={() => setSelectedId(project.id)}
-                    className={`project-item text-left p-4 rounded-lg ${project.id === selectedId ? "active" : ""}`}>
+                    className={`project-item neu-raised hover-lift text-left p-4 rounded-lg ${project.id === selectedId ? "active" : ""}`}>
                     <h3 className="text-gray-800 text-lg font-medium">{project.name}</h3>
                 </button>
             ))}

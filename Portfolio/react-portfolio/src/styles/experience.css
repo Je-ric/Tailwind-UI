@@ -1,24 +1,11 @@
-.exp-title {
-  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.4);
-}
-
-.exp-title span {
-  text-shadow: 1px 1px 0 #000, -1px -1px 0 #000, 1px -1px 0 #000,
-    -1px 1px 0 #000;
-}
-
-.skill-title {
-  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.4);
-}
-
 .experience-note {
-  text-shadow: 2px 2px 5px #bebebe, -2px -2px 5px #ffffff;
+  text-shadow: var(--text-shadow-embossed);
 }
 
 .neumorphism-3 {
   background: #dde1e7;
   box-shadow: -3px -3px 7px #ffffffa6, 3px 3px 5px rgba(94, 104, 121, 0.712);
-  transition: transform 140ms ease-in-out;
+  transition: transform var(--motion-quick) ease-in-out;
 }
 
 .neumorphism-3:hover {
@@ -37,7 +24,7 @@
 }
 
 .text-content h3 {
-  text-shadow: 2px 2px 5px #bebebe, -2px -2px 5px #ffffff;
+  text-shadow: var(--text-shadow-embossed);
 }
 
 .neumorphism-layer {
@@ -70,15 +57,14 @@
 }
 
 .progress {
-  background: linear-gradient(90deg, #40b6ff, #95ffe0, #40b6ff);
+  background: linear-gradient(90deg, var(--color-blue), var(--color-mint), var(--color-blue));
   background-size: 200% 100%;
   animation: grow 3s linear infinite alternate, gradient-move 6s linear infinite;
 }
 
 .filter-btn {
   transform: skew(-5deg);
-  box-shadow: 4px 4px 6px rgba(0, 0, 0, 0.1),
-    -4px -4px 6px rgba(255, 255, 255, 0.9);
+  box-shadow: var(--shadow-tag-color);
 }
 
 .filter-btn:nth-child(1) { background: linear-gradient(45deg, #f9d423, #ff4e50); }
@@ -89,17 +75,17 @@
 
 .filter-btn:hover {
   transform: skew(-5deg) translateY(-6px);
-  color: #333;
+  color: var(--color-text);
 }
 
 .filter-btn.active {
   background: transparent;
-  box-shadow: inset 4px 4px 6px #bebebe, inset -5px -5px 10px #ffffff;
+  box-shadow: inset 4px 4px 6px #bebebe, inset -5px -5px 10px var(--color-white);
   color: #000;
 }
 
 .filter-btn span {
-  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.4);
+  text-shadow: var(--text-shadow-heading);
   display: block;
   text-transform: capitalize;
   font-size: 0.8rem;

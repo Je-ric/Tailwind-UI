@@ -8,13 +8,13 @@ export default function Hobbies() {
                     <div className="flex-1 flex flex-col justify-evenly order-1 lg:order-2">
                         <div className="flex flex-col lg:flex-row justify-between items-center lg:items-end border-b-2 border-gray-300 pb-4 lg:pb-5 space-y-4 lg:space-y-0">
                             <h1 className="text-3xl sm:text-4xl lg:text-6xl font-bold leading-tight text-center lg:text-left tracking-widest text-gray-200">
-                                <span className="hobbies-title text-gray-800">
+                                <span className="hobbies-title text-gray-800 text-embossed">
                                     {"HOBBIES"}
                                 </span>
-                                <span className="amp-title mx-1 sm:mx-2">
+                                <span className="amp-title mx-1 sm:mx-2 text-outlined">
                                     {"&"}
                                 </span>
-                                <span className="interests-title text-gray-200">
+                                <span className="interests-title text-gray-200 text-embossed">
                                     {"INTERESTS"}
                                 </span>
                             </h1>
@@ -33,19 +33,19 @@ export default function Hobbies() {
                         <div className="flex flex-col lg:flex-row gap-6 pl-2 sm:pl-5 pt-5 lg:pt-6">
                             <div className="lg:shrink-0">
                                 <div className="flex flex-row lg:flex-col flex-wrap lg:flex-nowrap justify-start gap-3 lg:gap-4">
-                                    <div className="floating-tag px-4 py-2 rounded-3xl text-gray-800 font-bold transition-all duration-300 text-sm sm:text-base">
+                                    <div className="floating-tag px-4 py-2 rounded-3xl text-gray-800 font-bold transition-all duration-300 text-sm sm:text-base neu-surface">
                                         <Icon name="Music" className="" />
                                         {" Listening to Music\n                                "}
                                     </div>
-                                    <div className="floating-tag px-4 py-2 rounded-3xl text-gray-800 font-bold transition-all duration-300 text-sm sm:text-base">
+                                    <div className="floating-tag px-4 py-2 rounded-3xl text-gray-800 font-bold transition-all duration-300 text-sm sm:text-base neu-surface">
                                         <Icon name="Leaf" className="" />
                                         {" Nature\n                                "}
                                     </div>
-                                    <div className="floating-tag px-4 py-2 rounded-3xl text-gray-800 font-bold transition-all duration-300 text-sm sm:text-base">
+                                    <div className="floating-tag px-4 py-2 rounded-3xl text-gray-800 font-bold transition-all duration-300 text-sm sm:text-base neu-surface">
                                         <Icon name="Cpu" className="" />
                                         {" Technology\n                                "}
                                     </div>
-                                    <div className="floating-tag px-4 py-2 rounded-3xl text-gray-800 font-bold transition-all duration-300 text-sm sm:text-base">
+                                    <div className="floating-tag px-4 py-2 rounded-3xl text-gray-800 font-bold transition-all duration-300 text-sm sm:text-base neu-surface">
                                         <Icon name="ShoppingCart" className="" />
                                         {" E-Commerce\n                                "}
                                     </div>

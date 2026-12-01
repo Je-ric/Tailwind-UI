@@ -62,31 +62,31 @@ export default function About() {
                         {"Reach Me"}
                     </p>
                     <div className="profile-buttons flex flex-wrap justify-center gap-2">
-                        <a href="https://www.facebook.com/jeric.delacruz.18294" target="_blank" rel="noopener noreferrer" aria-label="Facebook" className=" social-icon">
+                        <a href="https://www.facebook.com/jeric.delacruz.18294" target="_blank" rel="noopener noreferrer" aria-label="Facebook" className="social-icon social-facebook">
                             <Icon name="Facebook" className="" />
                         </a>
-                        <a href="https://www.instagram.com/hiro.deecee/" target="_blank" rel="noopener noreferrer" aria-label="Instagram" className=" social-icon">
+                        <a href="https://www.instagram.com/hiro.deecee/" target="_blank" rel="noopener noreferrer" aria-label="Instagram" className="social-icon social-instagram">
                             <Icon name="Instagram" className="" />
                         </a>
-                        <a href="https://github.com/Je-ric" target="_blank" rel="noopener noreferrer" aria-label="Github" className=" social-icon">
+                        <a href="https://github.com/Je-ric" target="_blank" rel="noopener noreferrer" aria-label="Github" className="social-icon social-github">
                             <Icon name="Github" className="" />
                         </a>
-                        <a href="mailto:delacruz.jeric.j@gmail.com" target="_blank" rel="noopener noreferrer" aria-label="Gmail" className=" social-icon">
+                        <a href="mailto:delacruz.jeric.j@gmail.com" target="_blank" rel="noopener noreferrer" aria-label="Gmail" className="social-icon social-gmail">
                             <Icon name="Mail" className="" />
                         </a>
-                        <a href="https://www.linkedin.com/in/jeric-dela-cruz-34078340b" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" title="LinkedIn" className="social-icon">
+                        <a href="https://www.linkedin.com/in/jeric-dela-cruz-34078340b" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" title="LinkedIn" className="social-icon social-linkedin">
                             <Icon name="LinkedIn" />
                         </a>
-                        <a href="https://codepen.io/Je-richiro" target="_blank" rel="noopener noreferrer" aria-label="CodePen" title="CodePen" className="social-icon">
+                        <a href="https://codepen.io/Je-richiro" target="_blank" rel="noopener noreferrer" aria-label="CodePen" title="CodePen" className="social-icon social-codepen">
                             <Icon name="CodePen" />
                         </a>
-                        <a href="https://t.me/H1ROO" target="_blank" rel="noopener noreferrer" aria-label="Telegram" title="Telegram" className="social-icon">
+                        <a href="https://t.me/H1ROO" target="_blank" rel="noopener noreferrer" aria-label="Telegram" title="Telegram" className="social-icon social-telegram">
                             <Icon name="Telegram" />
                         </a>
-                        <a href="https://youtube.com/@Je-richiro" target="_blank" rel="noopener noreferrer" aria-label="YouTube" title="YouTube" className="social-icon">
+                        <a href="https://youtube.com/@Je-richiro" target="_blank" rel="noopener noreferrer" aria-label="YouTube" title="YouTube" className="social-icon social-youtube">
                             <Icon name="YouTube" />
                         </a>
-                        <a href="https://discordapp.com/users/848111406598455317" target="_blank" rel="noopener noreferrer" aria-label="Discord" title="Discord" className="social-icon">
+                        <a href="https://discordapp.com/users/848111406598455317" target="_blank" rel="noopener noreferrer" aria-label="Discord" title="Discord" className="social-icon social-discord">
                             <Icon name="Discord" />
                         </a>
                     </div>

@@ -1,0 +1,33 @@
+:root {
+    --color-surface: #e5e7eb;
+    --color-surface-muted: #e8e8e8;
+    --color-text: #333;
+    --color-white: #ffffff;
+    --color-shadow: #bebebe;
+    --color-blue: #40b6ff;
+    --color-mint: #95ffe0;
+    --color-accent: #0575e6;
+    --shadow-raised: 5px 5px 10px var(--color-shadow), -5px -5px 10px var(--color-white);
+    --shadow-raised-hover: 8px 8px 15px var(--color-shadow), -8px -8px 15px var(--color-white);
+    --shadow-panel-raised: 5px 5px 11px #c5c5c5, -5px -5px 11px #fbfbfb;
+    --shadow-panel-inset: inset 5px 5px 11px #c5c5c5, inset -5px -5px 11px #fbfbfb;
+    --shadow-tool-raised: 4px 4px 8px #a3b1c6, -4px -4px 8px var(--color-white);
+    --shadow-tool-inset: inset 3px 3px 6px #a3b1c6, inset -3px -3px 6px var(--color-white);
+    --shadow-tag-raised: 3px 3px 6px var(--color-shadow), -3px -3px 6px var(--color-white);
+    --shadow-tag-color: 4px 4px 6px rgba(0, 0, 0, 0.1), -4px -4px 6px rgba(255, 255, 255, 0.9);
+    --text-shadow-heading: 2px 2px 4px rgba(0, 0, 0, 0.4);
+    --text-shadow-embossed: 2px 2px 5px var(--color-shadow), -2px -2px 5px var(--color-white);
+    --text-shadow-soft: 1px 1px 3px var(--color-shadow), -1px -1px 3px var(--color-white);
+    --text-shadow-outline: 1px 1px 0 #000, -1px -1px 0 #000, 1px -1px 0 #000, -1px 1px 0 #000;
+    --motion-quick: 140ms;
+    --motion-normal: 0.2s;
+    --motion-hover: 0.3s;
+    --motion-slow: 0.5s;
+
+    --inspiration-outer-shadow: inset 4px 4px 8px #d1d1d1,
+    inset -4px -4px 8px var(--color-white);
+    --inspiration-outer-hover-shadow: inset 2px 2px 6px #c7c7c7,
+    inset -2px -2px 6px var(--color-white);
+    --inspiration-img-shadow: 2px 2px 4px #ccc, -2px -2px 4px #fff;
+}
+

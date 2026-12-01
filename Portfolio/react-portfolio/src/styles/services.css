@@ -1,19 +1,13 @@
 .service-left h1 {
-  text-shadow: 2px 2px 5px #bebebe, -2px -2px 5px #ffffff;
+  text-shadow: var(--text-shadow-embossed);
 }
 
 .service-left p {
-  text-shadow: 1px 1px 3px #bebebe, -1px -1px 3px #ffffff;
+  text-shadow: var(--text-shadow-soft);
 }
 
 .service-right .service-item {
-  box-shadow: 5px 5px 10px #bebebe, -5px -5px 10px #ffffff;
-  transition: transform 0.3s ease, box-shadow 0.3s ease;
-}
-
-.service-right .service-item:hover {
-  transform: translateY(-5px);
-  box-shadow: 8px 8px 15px #bebebe, -8px -8px 15px #ffffff;
+  transition: transform var(--motion-hover) ease, box-shadow var(--motion-hover) ease;
 }
 
 .service-right .service-item:hover .service-content h3,
@@ -26,29 +20,25 @@
 }
 
 .service-right .service-item i {
-  text-shadow: 1px 1px 3px #bebebe, -1px -1px 3px #ffffff;
+  text-shadow: var(--text-shadow-soft);
 }
 
 .service-right .service-item .service-content h3,
 .service-right .service-item .service-content p {
-  text-shadow: 1px 1px 3px #bebebe, -1px -1px 3px #ffffff;
+  text-shadow: var(--text-shadow-soft);
 }
 
 .service-group {
   box-shadow: inset 5px 5px 10px #cacaca, inset -5px -5px 10px #f6f6f6;
 }
 
-.service-group:hover {
-  transform: translateY(-5px);
-}
-
 .service-group i {
   display: flex;
   justify-content: center;
   align-items: center;
-  box-shadow: 5px 5px 10px #b8bec5, -5px -5px 10px #ffffff;
-  transition: box-shadow 0.3s ease, transform 0.3s ease, background 0.3s ease,
-    color 0.3s ease;
+  box-shadow: 5px 5px 10px #b8bec5, -5px -5px 10px var(--color-white);
+  transition: box-shadow var(--motion-hover) ease, transform var(--motion-hover) ease, background var(--motion-hover) ease,
+    color var(--motion-hover) ease;
 }
 
 .service-group:nth-child(1) i {
@@ -64,8 +54,7 @@
 .services-title.v2 {
   writing-mode: vertical-lr;
   text-orientation: mixed;
-  color: #e8e8e8;
-  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.4);
+  color: var(--color-surface-muted);
   position: relative;
   margin: 0 10px;
 }
@@ -74,12 +63,6 @@
   align-self: flex-start;
 }
 
-.whatido {
-  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.4);
-}
-
 .whatido .v1 {
-  color: #e8e8e8;
-  text-shadow: 1px 1px 0 #000, -1px -1px 0 #000, 1px -1px 0 #000,
-    -1px 1px 0 #000;
+  color: var(--color-surface-muted);
 }

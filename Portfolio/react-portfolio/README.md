@@ -35,3 +35,8 @@ Runtime: React 19 and React DOM 19. Icons: Boxicons 2.1.4 via CDN; Lucide React 
 
 ## Added skill icons
 Alpine.js, Vue.js and Livewire use SVGs from [Devicon](https://github.com/devicons/devicon). The upstream license is retained at `public/images/languages/DEVICON-LICENSE.txt`. Existing skill dates and percentages are preserved. Blade and DaisyUI are not added as separate skills.
+
+## Reusing portfolio styles
+Import shared styles once through `src/index.css`. Edit `src/styles/tokens.css` to adjust existing colors, shadow depths or timings centrally. `src/styles/shared.css` provides `neu-raised` (including stronger hover shadow), `neu-surface` (toolkit depth), `neu-inset`, `text-embossed`, `text-outlined` and `hover-lift`. Override `--hover-distance` on an element to retain a different lift distance. Components retain their existing transition properties and easing.
+
+Use `ServiceIcon` for the white-bordered circular service icons, `SectionHeading` for toolkit subsection headings, and `ToolkitItem` with the `productivity`, `versionControl` or `design` variant. Toolkit content is in `src/data/toolkit.js`. Social colors use named platform classes and do not depend on link order. Responsive layout and reduced-motion rules remain in `src/index.css`.

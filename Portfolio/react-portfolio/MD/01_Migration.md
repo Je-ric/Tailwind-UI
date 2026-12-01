@@ -11,9 +11,11 @@ Plan: copy all assets and seven section styles into this isolated folder; conver
 ## Files Used (Source of Truth)
 - src/App.jsx and src/index.css: layout and responsive behavior.
 - src/sections/: seven migrated sections.
-- src/components/: icons, navigation, project and skill cards.
-- src/data/: projects and skills.
-- src/styles/: copied original section CSS.
+- src/components/: icons, navigation, project and skill cards; ServiceIcon, SectionHeading and ToolkitItem share repeated markup.
+- src/data/: projects, skills and the productivity/version-control/design toolkit entries.
+- src/styles/tokens.css: shared colors, shadow depths, text effects and motion durations.
+- src/styles/shared.css: reusable surfaces, text treatments, hover lift and service icon styling.
+- src/styles/: section-specific effects and layouts.
 - scripts/check-canonical-classes.mjs: canonical class check using the installed Tailwind design system.
 - public/images/: copied original assets.
 
@@ -40,3 +42,8 @@ The education portrait is removed per the user request. Timeline cards use the f
 
 ## Validation
 See README.md for commands and the validation report. Original files are hashed before migration and checked afterward.
+
+## Shared styling refactor
+Plan: extract existing colors, shadow variants and animation durations into tokens.css; place reusable surface, text-effect and hover classes in shared.css. Keep existing depth, timing and responsive rules. Extract repeated service icons, toolkit items and toolkit headings into focused React components. Remove duplicate media queries, unused social ID rules and redundant breakpoint classes. Use named social classes to preserve colors when links are reordered. Validate server rendering, content/assets, canonical classes and the production build. Temporary pre-refactor snapshots were unavailable across isolated execution sessions, so a full before/after DOM comparison could not be completed. Live visual validation remains unavailable because Chrome control was denied earlier.
+
+Refactor validation: production build, three existing tests, Tailwind canonical class scan, server rendering of all sections/cards, and CSS parsing/custom-property reference/cycle checks passed. Social layout and colors now live together in profile.css. Original standalone files remain unchanged.
