@@ -1,4 +1,5 @@
 const icons = {
+    ChevronDown: "bx-chevron-down",
     LinkedIn: "bxl-linkedin-square",
     CodePen: "bxl-codepen",
     Telegram: "bxl-telegram",

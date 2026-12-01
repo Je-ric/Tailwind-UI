@@ -5,7 +5,7 @@ import { toolkit } from "../data/toolkit";
 export default function Toolkit() {
     return (
         <>
-            <div className="toolkit-container flex flex-col pt-5 mx-4 md:mx-8 lg:mx-16 my-8" id="toolkit-container">
+            <div className="toolkit-container flex flex-col" id="toolkit-container">
                 <div className="toolkit-top flex flex-col lg:flex-row justify-between">
                     <div className="toolkit-left flex-1 border-r-0 lg:border-r-2 border-gray-300 pr-0 lg:pr-5 mb-6 lg:mb-0">
                         <div className="productivity pb-5">

@@ -10,7 +10,7 @@ export default function Experience() {
     const [category, setCategory] = useState("");
     const visibleSkills = filterSkills(skills, category);
     return (
-        <div className="experience-container border-l border-gray-300 my-8">
+        <div className="experience-container border-l border-gray-300">
             <h1 className="exp-title section-heading font-bold tracking-widest pl-4 text-gray-800 mb-6 text-embossed">
                 EXPERIENCE <span className="text-gray-200 text-outlined">OVERVIEW</span>
             </h1>

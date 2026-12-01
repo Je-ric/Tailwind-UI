@@ -1,4 +1,7 @@
 :root {
+    --space-page: 16px;
+    --space-pane: 16px;
+    --space-section: 32px;
     --color-surface: #e5e7eb;
     --color-surface-muted: #e8e8e8;
     --color-text: #333;
@@ -7,6 +10,8 @@
     --color-blue: #40b6ff;
     --color-mint: #95ffe0;
     --color-accent: #0575e6;
+    --gradient-accent: linear-gradient(-60deg, var(--color-blue), var(--color-mint));
+    --gradient-navigation-text: linear-gradient(-60deg, #240b36, var(--color-text));
     --shadow-raised: 5px 5px 10px var(--color-shadow), -5px -5px 10px var(--color-white);
     --shadow-raised-hover: 8px 8px 15px var(--color-shadow), -8px -8px 15px var(--color-white);
     --shadow-panel-raised: 5px 5px 11px #c5c5c5, -5px -5px 11px #fbfbfb;
@@ -31,3 +36,11 @@
     --inspiration-img-shadow: 2px 2px 4px #ccc, -2px -2px 4px #fff;
 }
 
+
+@media (min-width: 640px) {
+    :root {
+        --space-page: 24px;
+        --space-pane: 24px;
+        --space-section: 48px;
+    }
+}

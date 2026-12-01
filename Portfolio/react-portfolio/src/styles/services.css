@@ -2,10 +2,6 @@
   text-shadow: var(--text-shadow-embossed);
 }
 
-.service-left p {
-  text-shadow: var(--text-shadow-soft);
-}
-
 .service-right .service-item {
   transition: transform var(--motion-hover) ease, box-shadow var(--motion-hover) ease;
 }
@@ -17,15 +13,6 @@
   background-clip: text;
   -webkit-text-fill-color: transparent;
   text-shadow: none;
-}
-
-.service-right .service-item i {
-  text-shadow: var(--text-shadow-soft);
-}
-
-.service-right .service-item .service-content h3,
-.service-right .service-item .service-content p {
-  text-shadow: var(--text-shadow-soft);
 }
 
 .service-group {
@@ -54,13 +41,8 @@
 .services-title.v2 {
   writing-mode: vertical-lr;
   text-orientation: mixed;
-  color: var(--color-surface-muted);
   position: relative;
-  margin: 0 10px;
-}
-
-.rotate {
-  align-self: flex-start;
+  margin: 0;
 }
 
 .whatido .v1 {

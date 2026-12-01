@@ -4,6 +4,7 @@
 .neu-raised:hover { box-shadow: var(--shadow-raised-hover); }
 .text-embossed { text-shadow: var(--text-shadow-heading); }
 .text-outlined { text-shadow: var(--text-shadow-outline); }
+.text-shadow-soft { text-shadow: var(--text-shadow-soft); }
 .hover-lift:hover { transform: translateY(var(--hover-distance, -5px)); }
 
 .service-icon {

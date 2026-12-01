@@ -3,7 +3,7 @@ import Icon from "../components/Icon";
 export default function Hobbies() {
     return (
         <>
-            <div className="mx-4 sm:mx-6 lg:mx-16 my-8 space-y-6" id="hobbies-container">
+            <div className="space-y-6" id="hobbies-container">
                 <div className="flex flex-col lg:flex-row border-b-2 border-gray-300 pb-6">
                     <div className="flex-1 flex flex-col justify-evenly order-1 lg:order-2">
                         <div className="flex flex-col lg:flex-row justify-between items-center lg:items-end border-b-2 border-gray-300 pb-4 lg:pb-5 space-y-4 lg:space-y-0">
