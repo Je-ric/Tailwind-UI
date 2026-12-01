@@ -1,0 +1,37 @@
+# React Portfolio
+An isolated React 19 + Vite 6 + Tailwind CSS 4 migration. The original HTML, CSS and assets outside this folder are untouched. No backend or database.
+
+## Run
+From this folder:
+```powershell
+npm install
+npm run dev
+```
+Use the Local URL printed by Vite. For a production build, run `npm run build`; serve `dist/` as a static website. Run `npm test` for content, filtering and original-file preservation checks. Run `npm run check:classes` to check React markup against the installed Tailwind canonical class suggestions (16px rem baseline).
+
+## Structure
+- `src/sections/`: About, Hobbies, Experience, Education, Services, Toolkit, Projects.
+- `src/components/`: Navigation, Icon, SkillCard, ProjectCard.
+- `src/data/`: original project descriptions/tags, skills/categories and experience note.
+- `src/styles/`: original section CSS, with responsive overrides in `src/index.css`.
+- `public/images/`: all original images copied into the new project.
+- `MD/01_Migration.md`: audit, plan and behavior.
+
+## Preserved and improved
+All seven sections, six projects, fifteen skills, social/contact links, toolkit logos, education history, gradients, soft shadows and hover effects are retained. Project selection and skill filters use React state. Keyboard focus, real project buttons, link labels, reduced motion and lazy-loaded content images improve accessibility. Boxicons 2.1.4 uses the same icon classes and CDN stylesheet as the original portfolio. Missing profile placeholder now uses the existing Baymax image.
+
+At desktop widths of at least 1024px and heights of at least 700px, About Me stays stationary while only the right pane scrolls. Small or short viewports use normal document scrolling so profile content is accessible. Navigation wraps on mobile. No dark theme was added because the original has none. Framer Motion is omitted because CSS already supplies the existing animations.
+
+## Dependencies
+Runtime: React 19 and React DOM 19. Icons: Boxicons 2.1.4 via CDN; Lucide React was uninstalled. Build tools: Vite 6 (compatible with the installed Node 22.13), Vite React plugin, Tailwind CSS 4 and its Vite plugin. No dependencies removed from the original project.
+
+## Validation results
+- Production build passed with Vite 6.4.6.
+- Original-file hashes passed; all original HTML, CSS and image bytes remain unchanged.
+- Three focused Node tests passed: original preservation, project/skill assets, and filter behavior.
+- All 70 original image assets were copied; all migrated static image references resolve.
+- Live browser validation remains incomplete: the browser extension was unavailable, and native Chrome control returned “Computer Use was not approved to use Google Chrome.” Viewport checks at 320, 480, 768, 1024, 1440 and 1920px, visual sidebar fitting and actual pointer/keyboard interactions still need browser verification. Build success alone does not verify these behaviors.
+- Git diff was unavailable because the parent Git worktree points at an inaccessible path; original hashes provide preservation evidence instead.
+
+## Added skill icons
+Alpine.js, Vue.js and Livewire use SVGs from [Devicon](https://github.com/devicons/devicon). The upstream license is retained at `public/images/languages/DEVICON-LICENSE.txt`. Existing skill dates and percentages are preserved. Blade and DaisyUI are not added as separate skills.

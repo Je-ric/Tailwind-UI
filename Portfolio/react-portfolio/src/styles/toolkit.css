@@ -1,0 +1,112 @@
+:root {
+  --default-box-shadow: 4px 4px 8px #a3b1c6, -4px -4px 8px #ffffff;
+  --inset-box-shadow: inset 3px 3px 6px #a3b1c6, inset -3px -3px 6px #ffffff;
+  --inspiration-outer-shadow: inset 4px 4px 8px #d1d1d1,
+    inset -4px -4px 8px #ffffff;
+  --inspiration-outer-hover-shadow: inset 2px 2px 6px #c7c7c7,
+    inset -2px -2px 6px #ffffff;
+  --inspiration-tag-shadow: 3px 3px 6px #bebebe, -3px -3px 6px #ffffff;
+  --inspiration-img-shadow: 2px 2px 4px #ccc, -2px -2px 4px #fff;
+}
+
+.dt-tag {
+  box-shadow: var(--default-box-shadow);
+  transition: all 0.3s ease;
+}
+.dt-tag:hover {
+  transform: translateY(-5px);
+}
+
+.lr-tag-group {
+  box-shadow: var(--default-box-shadow);
+}
+.lr-tag {
+  box-shadow: var(--inset-box-shadow);
+  transition: background 0.3s ease, transform 0.3s ease;
+}
+
+.v-tag {
+  box-shadow: var(--default-box-shadow);
+  position: relative;
+  transition: box-shadow 0.3s ease, transform 0.3s ease;
+  overflow: hidden;
+}
+.v-tag:hover {
+  transform: translateY(-5px);
+}
+.v-tag::before {
+  content: "";
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  right: 10px;
+  bottom: 10px;
+  border-radius: 10px;
+  background-color: #e8e8e8;
+  box-shadow: var(--inset-box-shadow);
+  z-index: 0;
+}
+.v-tag img,
+.v-tag h3,
+.v-tag p {
+  position: relative;
+  z-index: 1;
+}
+
+.v-tag:nth-child(1) { background: linear-gradient(135deg, #333333, #6e6e6e); }
+.v-tag:nth-child(2) { background: linear-gradient(135deg, #4285f4, #34a853, #fbbc05, #ea4335); }
+.v-tag:nth-child(3) { background: linear-gradient(135deg, #007bff, #72c6ff); }
+
+.p-tag {
+  box-shadow: var(--default-box-shadow);
+  transition: transform 0.3s ease, box-shadow 0.3s ease, background 0.3s ease;
+}
+.p-tag:hover {
+  transform: translateY(-8px);
+}
+.p-tag-group .p-tag .p-img-wrapper {
+  box-shadow: var(--inset-box-shadow);
+}
+
+.d-tag {
+  box-shadow: var(--default-box-shadow);
+  transition: transform 0.3s ease;
+}
+.d-tag:hover {
+  transform: translateY(-8px);
+}
+.d-tag-group .d-tag .d-img-wrapper {
+  box-shadow: inset 3px 3px 5px #bebebe, inset -3px -3px 5px #ffffff;
+}
+
+.i-tag-outer {
+  box-shadow: var(--inspiration-outer-shadow);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.i-tag-outer:hover {
+  box-shadow: var(--inspiration-outer-hover-shadow);
+  transform: translateY(-4px);
+}
+.i-tag {
+  box-shadow: var(--inspiration-tag-shadow);
+  transition: background 0.3s ease;
+}
+.i-tag img {
+  box-shadow: var(--inspiration-img-shadow);
+}
+
+@media (max-width: 640px) {
+  .i-tag-group {
+    gap: 8px;
+  }
+  .i-tag {
+    padding: 4px 8px;
+  }
+  .i-tag-outer {
+    padding: 6px;
+  }
+}
+
+.timeline-title {
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.4);
+}

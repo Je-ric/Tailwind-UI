@@ -1,0 +1,25 @@
+import { useState } from "react";
+import { projects } from "../data/projects";
+import ProjectCard from "../components/ProjectCard";
+
+export default function Projects() {
+    const [selectedId, setSelectedId] = useState(null);
+    const selected = projects.find(project => project.id === selectedId);
+    return <div className="projects-container flex flex-col xl:flex-row w-full rounded-2xl">
+        <div className="project-list p-6 flex flex-col gap-4 border-gray-300" aria-label="Choose a project">
+            {projects.map(project => (
+                <button key={project.id} type="button" aria-pressed={project.id === selectedId}
+                    aria-controls="project-content" onClick={() => setSelectedId(project.id)}
+                    className={`project-item text-left p-4 rounded-lg ${project.id === selectedId ? "active" : ""}`}>
+                    <h3 className="text-gray-800 text-lg font-medium">{project.name}</h3>
+                </button>
+            ))}
+        </div>
+        <div id="project-content" className="flex-1 min-w-0 p-6">
+            {selected ? <ProjectCard project={selected} /> : <div className="project-details text-center md:text-left">
+                <h2 className="text-3xl font-semibold mb-4">Select a Project</h2>
+                <p className="text-gray-600 text-lg">Click on a project from the list to view its details.</p>
+            </div>}
+        </div>
+    </div>;
+}

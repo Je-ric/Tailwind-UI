@@ -1,0 +1,1 @@
+export const experienceNote = "The languages and experience listed below represent an estimate of my usage with each language and tool. It does not reflect my level of expertise, but rather the time I have spent working with each language. The timeframes exclude vacation days, holidays, and other breaks.";

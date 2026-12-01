@@ -1,0 +1,85 @@
+.service-left h1 {
+  text-shadow: 2px 2px 5px #bebebe, -2px -2px 5px #ffffff;
+}
+
+.service-left p {
+  text-shadow: 1px 1px 3px #bebebe, -1px -1px 3px #ffffff;
+}
+
+.service-right .service-item {
+  box-shadow: 5px 5px 10px #bebebe, -5px -5px 10px #ffffff;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.service-right .service-item:hover {
+  transform: translateY(-5px);
+  box-shadow: 8px 8px 15px #bebebe, -8px -8px 15px #ffffff;
+}
+
+.service-right .service-item:hover .service-content h3,
+.service-right .service-item:hover .service-content p,
+.service-right .service-item:hover i {
+  background: -webkit-linear-gradient(-60deg, #fc466b, #3f5efb);
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  text-shadow: none;
+}
+
+.service-right .service-item i {
+  text-shadow: 1px 1px 3px #bebebe, -1px -1px 3px #ffffff;
+}
+
+.service-right .service-item .service-content h3,
+.service-right .service-item .service-content p {
+  text-shadow: 1px 1px 3px #bebebe, -1px -1px 3px #ffffff;
+}
+
+.service-group {
+  box-shadow: inset 5px 5px 10px #cacaca, inset -5px -5px 10px #f6f6f6;
+}
+
+.service-group:hover {
+  transform: translateY(-5px);
+}
+
+.service-group i {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  box-shadow: 5px 5px 10px #b8bec5, -5px -5px 10px #ffffff;
+  transition: box-shadow 0.3s ease, transform 0.3s ease, background 0.3s ease,
+    color 0.3s ease;
+}
+
+.service-group:nth-child(1) i {
+  background: linear-gradient(135deg, #f7accf, #ff1053);
+}
+.service-group:nth-child(2) i {
+  background: linear-gradient(135deg, #00c6ff, #0072ff, #ac34f1);
+}
+.service-group:nth-child(3) i {
+  background: linear-gradient(135deg, #ffcc00, #ff6600, #e56b46);
+}
+
+.services-title.v2 {
+  writing-mode: vertical-lr;
+  text-orientation: mixed;
+  color: #e8e8e8;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.4);
+  position: relative;
+  margin: 0 10px;
+}
+
+.rotate {
+  align-self: flex-start;
+}
+
+.whatido {
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.4);
+}
+
+.whatido .v1 {
+  color: #e8e8e8;
+  text-shadow: 1px 1px 0 #000, -1px -1px 0 #000, 1px -1px 0 #000,
+    -1px 1px 0 #000;
+}
